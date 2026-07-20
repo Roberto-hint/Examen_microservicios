@@ -1,0 +1,2 @@
+package pe.edu.tecsup.notificaciones.domain; import jakarta.persistence.*; import lombok.*; import org.hibernate.annotations.*; import java.time.*;
+@Entity @Getter @Setter @NoArgsConstructor @AllArgsConstructor public class Notificacion { @Id @GeneratedValue(strategy=GenerationType.IDENTITY) private Long id; private String destino; private String mensaje; private String canal; private String estado; private LocalDateTime fechaEnvio; @CreationTimestamp @Column(updatable=false) private LocalDateTime fechaCreacion; @UpdateTimestamp private LocalDateTime fechaActualizacion; }

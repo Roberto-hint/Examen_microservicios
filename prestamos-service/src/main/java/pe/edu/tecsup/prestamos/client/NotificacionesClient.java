@@ -1,0 +1,2 @@
+package pe.edu.tecsup.prestamos.client; import org.springframework.stereotype.Component; import org.springframework.web.client.RestClient; import pe.edu.tecsup.prestamos.dto.NotificacionRequest;
+@Component public class NotificacionesClient {private final RestClient client; public NotificacionesClient(RestClient.Builder builder){client=builder.build();} public void enviar(NotificacionRequest aviso){client.post().uri("http://notificaciones-service/api/v1/notificaciones").body(aviso).retrieve().toBodilessEntity();}}

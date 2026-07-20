@@ -1,0 +1,1 @@
+package pe.edu.tecsup.libros.repository; import org.springframework.data.jpa.repository.JpaRepository; import pe.edu.tecsup.libros.domain.Ejemplar; public interface EjemplarRepository extends JpaRepository<Ejemplar,String> {}

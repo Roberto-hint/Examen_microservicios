@@ -1,0 +1,1 @@
+package pe.edu.tecsup.prestamos.repository; import org.springframework.data.jpa.repository.JpaRepository; import pe.edu.tecsup.prestamos.domain.Prestamo; public interface PrestamoRepository extends JpaRepository<Prestamo,Long>{}

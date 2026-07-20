@@ -1,0 +1,1 @@
+package pe.edu.tecsup.notificaciones.repository; import org.springframework.data.jpa.repository.JpaRepository; import pe.edu.tecsup.notificaciones.domain.Notificacion; public interface NotificacionRepository extends JpaRepository<Notificacion,Long>{}

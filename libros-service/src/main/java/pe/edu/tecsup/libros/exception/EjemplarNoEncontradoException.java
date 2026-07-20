@@ -1,0 +1,1 @@
+package pe.edu.tecsup.libros.exception; public class EjemplarNoEncontradoException extends RuntimeException { public EjemplarNoEncontradoException(String codigo){super("Ejemplar no existe: "+codigo);} }

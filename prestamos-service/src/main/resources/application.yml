@@ -1,0 +1,17 @@
+server:
+  port: 8082
+spring:
+  application:
+    name: prestamos-service
+  datasource:
+    url: jdbc:postgresql://localhost:5433/prestamosdb
+    username: prestamos
+    password: prestamos123
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/

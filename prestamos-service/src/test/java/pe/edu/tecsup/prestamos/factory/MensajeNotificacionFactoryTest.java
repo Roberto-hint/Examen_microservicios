@@ -1,0 +1,2 @@
+package pe.edu.tecsup.prestamos.factory; import static org.junit.jupiter.api.Assertions.*; import org.junit.jupiter.api.Test; import pe.edu.tecsup.prestamos.domain.*;
+class MensajeNotificacionFactoryTest {@Test void creaMensajeDeRechazo(){Prestamo p=new Prestamo();p.setCodigoEjemplar("BIB-1");p.setEstado(EstadoPrestamo.RECHAZADA);p.setMotivoRechazo("No disponible");assertTrue(new MensajeNotificacionFactory().crear(p).contains("No disponible"));}}

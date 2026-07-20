@@ -1,0 +1,17 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: libros-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/librosdb
+    username: libros
+    password: libros123
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/

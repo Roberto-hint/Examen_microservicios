@@ -1,0 +1,1 @@
+package pe.edu.tecsup.prestamos; import org.springframework.boot.*; import org.springframework.boot.autoconfigure.*; @SpringBootApplication public class PrestamosApplication {public static void main(String[] a){SpringApplication.run(PrestamosApplication.class,a);}}

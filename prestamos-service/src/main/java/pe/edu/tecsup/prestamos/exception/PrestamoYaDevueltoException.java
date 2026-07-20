@@ -1,0 +1,1 @@
+package pe.edu.tecsup.prestamos.exception; public class PrestamoYaDevueltoException extends RuntimeException {public PrestamoYaDevueltoException(Long id){super("El préstamo "+id+" ya fue devuelto");}}
